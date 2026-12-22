@@ -1,4 +1,4 @@
-# Results of World Robot Summit 2025 Simulation Disaster Challenge
+# Results of the World Robot Summit 2025 Simulation Disaster Challenge
 
 This dataset accompanies the manuscript **Competition Analysis of the World Robot Summit 2025 Simulation Disaster Challenge: Task-Level Performance Evaluation Using Success-Rate Metrics**.
 
@@ -18,11 +18,19 @@ Each row represents one team, round, area and task type. Team IDs are consistent
 
 | Column | Meaning |
 | --- | --- |
-| `Team ID` | Team identifier, such as `Team F`. |
+| `Team ID` | Team identifier ranging from `Team A` to `Team J`. |
 | `Round` | Competition round. |
 | `Area` | Area where the task was located, or the extended area for a final-round return. |
-| `Task` | Task type as labeled in the manuscript figures. |
+| `Task` | Task type as labeled in the manuscript. |
 | `Successful Task Instances` | Number of instances in which the team met all completion criteria. |
 | `Task Opportunities` | Number of task instances available to the team, including those it did not attempt. |
 | `Points per Completion` | Points awarded for each full completion before the return penalty. |
 | `Partial Score` | Total partial credit for this row before the return penalty. |
+
+## Notes
+
+**Zero opportunities.** A row with zero opportunities indicates that the task was absent from the area. Exclude it when averaging task success rates. A row with positive opportunities and zero successes contributes a rate of zero.
+
+**Return.** Each team has one return opportunity per area or extended area. Both robots must return within the time limit for the team to succeed. The two scoring fields are blank because `Return` carries no separate points. If either robot fails to return within the time limit, the score obtained in the corresponding area is halved.
+
+**Fire.** A successful instance requires completion of the full firefighting sequence. Partial credit contributes to the total score but does not count as a successful task instance. For example, Team H earned 15 partial points for `Fire` in Area 2 of the final round and recorded zero successful instances.
