@@ -1,4 +1,4 @@
-# Results of the World Robot Summit 2025 Simulation Disaster Challenge
+# Point Allocations and Task-Level Results of the World Robot Summit 2025 Simulation Disaster Challenge
 
 This dataset accompanies the manuscript **Competition Analysis of the World Robot Summit 2025 Simulation Disaster Challenge: Task-Level Performance Evaluation Using Success-Rate Metrics**.
 
@@ -29,8 +29,8 @@ Each row represents one team, round, area and task type. Team IDs are consistent
 
 ## Notes
 
-**Zero opportunities.** A row with zero opportunities indicates that the task was absent from the area. Exclude it when averaging task success rates. A row with positive opportunities and zero successes contributes a rate of zero.
+**Zero opportunities.** A row with zero opportunities indicates that the task was absent from the area. Such rows do not contribute to the total number of successes or opportunities.
 
-**Return.** Each team has one return opportunity per area or extended area. Both robots must return within the time limit for the team to succeed. The two scoring fields are blank because `Return` carries no separate points. If either robot fails to return within the time limit, the score obtained in the corresponding area is halved.
+**Return.** Each team has one return opportunity per area or extended area. Both robots must return within the time limit for the team to succeed. The two scoring fields are blank because `Return` carries no separate points. If either robot fails to return within the time limit, the score obtained in the corresponding area or extended area is halved.
 
 **Fire.** A successful instance requires completion of the full firefighting sequence. Partial credit contributes to the total score but does not count as a successful task instance. For example, Team H earned 15 partial points for `Fire` in Area 2 of the final round and recorded zero successful instances.
