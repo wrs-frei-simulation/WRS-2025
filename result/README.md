@@ -8,9 +8,9 @@ The three CSV files contain the counts and scoring information needed to reprodu
 
 | File | Value in `Round` | Teams | Data rows |
 | --- | --- | ---: | ---: |
-|  | `Preliminary` | 10 | 480 |
-|  | `Semi` | 6 | 288 |
-|  | `Final` | 4 | 184 |
+| ./preliminary-result.csv | `Preliminary` | 10 | 480 |
+| ./semi-result.csv | `Semi` | 6 | 288 |
+| ./final-result.csv | `Final` | 4 | 184 |
 
 Each row represents one team, round, area and task type. Team IDs are consistent across rounds. The files contain 952 data rows in total, excluding headers.
 
