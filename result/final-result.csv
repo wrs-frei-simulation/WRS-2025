@@ -16,7 +16,7 @@ Team E,Final,Area 2,Switch,0,0,0,0
 Team E,Final,Area 2,Door,0,0,0,0
 Team E,Final,Area 2,Rod,0,0,0,0
 Team E,Final,Area 2,Malfunctioning Robot,2,2,20,0
-Team E,Final,Area 2,Fire,0,2,65,0
+Team E,Final,Area 2,Fire,0,2,130,0
 Team E,Final,Area 2,Lever,1,1,10,0
 Team E,Final,Area 2,Valve,0,3,20,0
 Team E,Final,Area 2,QR Code,7,10,10,0
@@ -62,7 +62,7 @@ Team F,Final,Area 2,Switch,0,0,0,0
 Team F,Final,Area 2,Door,0,0,0,0
 Team F,Final,Area 2,Rod,0,0,0,0
 Team F,Final,Area 2,Malfunctioning Robot,2,2,20,0
-Team F,Final,Area 2,Fire,1,2,65,0
+Team F,Final,Area 2,Fire,1,2,130,0
 Team F,Final,Area 2,Lever,1,1,10,0
 Team F,Final,Area 2,Valve,0,3,20,0
 Team F,Final,Area 2,QR Code,8,10,10,0
@@ -108,7 +108,7 @@ Team H,Final,Area 2,Switch,0,0,0,0
 Team H,Final,Area 2,Door,0,0,0,0
 Team H,Final,Area 2,Rod,0,0,0,0
 Team H,Final,Area 2,Malfunctioning Robot,2,2,20,0
-Team H,Final,Area 2,Fire,0,2,65,15
+Team H,Final,Area 2,Fire,0,2,130,30
 Team H,Final,Area 2,Lever,1,1,10,0
 Team H,Final,Area 2,Valve,1,3,20,0
 Team H,Final,Area 2,QR Code,6,10,10,0
@@ -154,7 +154,7 @@ Team I,Final,Area 2,Switch,0,0,0,0
 Team I,Final,Area 2,Door,0,0,0,0
 Team I,Final,Area 2,Rod,0,0,0,0
 Team I,Final,Area 2,Malfunctioning Robot,2,2,20,0
-Team I,Final,Area 2,Fire,0,2,65,0
+Team I,Final,Area 2,Fire,0,2,130,0
 Team I,Final,Area 2,Lever,1,1,10,0
 Team I,Final,Area 2,Valve,2,3,20,0
 Team I,Final,Area 2,QR Code,3,10,10,0

@@ -17,7 +17,7 @@ Team B,Semi,Area 2,Switch,0,0,0,0
 Team B,Semi,Area 2,Door,0,0,0,0
 Team B,Semi,Area 2,Rod,0,0,0,0
 Team B,Semi,Area 2,Malfunctioning Robot,0,2,20,0
-Team B,Semi,Area 2,Fire,0,2,65,0
+Team B,Semi,Area 2,Fire,0,2,130,0
 Team B,Semi,Area 2,Lever,1,1,10,0
 Team B,Semi,Area 2,Valve,1,3,20,0
 Team B,Semi,Area 2,QR Code,1,10,10,0
@@ -65,7 +65,7 @@ Team D,Semi,Area 2,Switch,0,0,0,0
 Team D,Semi,Area 2,Door,0,0,0,0
 Team D,Semi,Area 2,Rod,0,0,0,0
 Team D,Semi,Area 2,Malfunctioning Robot,0,2,20,0
-Team D,Semi,Area 2,Fire,0,2,65,0
+Team D,Semi,Area 2,Fire,0,2,130,0
 Team D,Semi,Area 2,Lever,1,1,10,0
 Team D,Semi,Area 2,Valve,1,3,20,0
 Team D,Semi,Area 2,QR Code,4,10,10,0
@@ -113,7 +113,7 @@ Team E,Semi,Area 2,Switch,0,0,0,0
 Team E,Semi,Area 2,Door,0,0,0,0
 Team E,Semi,Area 2,Rod,0,0,0,0
 Team E,Semi,Area 2,Malfunctioning Robot,2,2,20,0
-Team E,Semi,Area 2,Fire,0,2,65,0
+Team E,Semi,Area 2,Fire,0,2,130,0
 Team E,Semi,Area 2,Lever,1,1,10,0
 Team E,Semi,Area 2,Valve,0,3,20,0
 Team E,Semi,Area 2,QR Code,7,10,10,0
@@ -161,7 +161,7 @@ Team F,Semi,Area 2,Switch,0,0,0,0
 Team F,Semi,Area 2,Door,0,0,0,0
 Team F,Semi,Area 2,Rod,0,0,0,0
 Team F,Semi,Area 2,Malfunctioning Robot,1,2,20,0
-Team F,Semi,Area 2,Fire,1,2,65,0
+Team F,Semi,Area 2,Fire,1,2,130,0
 Team F,Semi,Area 2,Lever,0,1,10,0
 Team F,Semi,Area 2,Valve,1,3,20,0
 Team F,Semi,Area 2,QR Code,8,10,10,0
@@ -209,7 +209,7 @@ Team H,Semi,Area 2,Switch,0,0,0,0
 Team H,Semi,Area 2,Door,0,0,0,0
 Team H,Semi,Area 2,Rod,0,0,0,0
 Team H,Semi,Area 2,Malfunctioning Robot,0,2,20,0
-Team H,Semi,Area 2,Fire,0,2,65,0
+Team H,Semi,Area 2,Fire,0,2,130,0
 Team H,Semi,Area 2,Lever,1,1,10,0
 Team H,Semi,Area 2,Valve,1,3,20,0
 Team H,Semi,Area 2,QR Code,3,10,10,0
@@ -257,7 +257,7 @@ Team I,Semi,Area 2,Switch,0,0,0,0
 Team I,Semi,Area 2,Door,0,0,0,0
 Team I,Semi,Area 2,Rod,0,0,0,0
 Team I,Semi,Area 2,Malfunctioning Robot,2,2,20,0
-Team I,Semi,Area 2,Fire,0,2,65,0
+Team I,Semi,Area 2,Fire,0,2,130,0
 Team I,Semi,Area 2,Lever,1,1,10,0
 Team I,Semi,Area 2,Valve,2,3,20,0
 Team I,Semi,Area 2,QR Code,3,10,10,0
