@@ -33,4 +33,6 @@ Each row represents one team, round, area and task type. Team IDs are consistent
 
 **Return.** Each team has one return opportunity per area or extended area. Both robots must return within the time limit for the team to succeed. The two scoring fields are blank because `Return` carries no separate points. If either robot fails to return within the time limit, the score obtained in the corresponding area or extended area is halved.
 
-**Fire.** A successful instance requires completion of the full firefighting sequence. Partial credit contributes to the total score but does not count as a successful task instance. For example, Team H earned 15 partial points for `Fire` in Area 2 of the final round and recorded zero successful instances.
+**Fire.** A successful instance requires completion of the full firefighting sequence. Partial credit contributes to the total score but does not count as a successful task instance. For example, Team H earned 30 partial points for `Fire` in Area 2 of the final round and recorded zero successful instances.
+
+**Bonus points.** Bonus points awarded for the development of original robots and for 3D mapping are excluded from this dataset. Consequently, rankings based on the scores calculated from these data may differ from the official competition rankings. However, the exclusion of these bonus points did not affect which teams advanced to the semifinal and final rounds.
